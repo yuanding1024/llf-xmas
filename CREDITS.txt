@@ -1,0 +1,9 @@
+LLF 奶龙圣诞树（定制版）
+
+本页面基于 GGY260604 的开源项目 “Nailong-Christmas-Tree” 修改而来：
+https://github.com/GGY260604/Nailong-Christmas-Tree
+
+定制内容：在中央树干中下段增加了一枚 LLF 金色铭牌，并将 Three.js 及插件改为本地打包（不再依赖 CDN）。
+
+Three.js r170 — Copyright 2010-2024 Three.js Authors，MIT License。
+奶龙角色、图片、语音与背景音乐的权利归各自权利人所有，本页面仅作节日祝福与个人分享使用。
